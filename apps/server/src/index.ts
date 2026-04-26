@@ -70,7 +70,7 @@ server.on('request', (req, res) => {
 });
 
 // CTFd ポーリング開始
-// startPolling();
+startPolling();
 
 // サーバー起動
 server.listen(Env.PORT, () => {
