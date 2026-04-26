@@ -1,0 +1,45 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// チーム情報
+model Team {
+  id      Int    @id
+  name    String
+  score   Int    @default(0)
+  members String @default("[]") // JSON array of member names
+}
+
+// チャレンジ情報
+model Challenge {
+  id       Int    @id
+  name     String
+  category String
+  value    Int
+  solves   Int    @default(0)
+}
+
+// Solve (チームがチャレンジを解いた記録)
+model Solve {
+  id          Int      @id @default(autoincrement())
+  teamId      Int
+  challengeId Int
+  userId      Int
+  userName    String
+  date        DateTime
+
+  @@unique([teamId, challengeId])
+}
+
+// スコア推移の履歴
+model ScoreHistory {
+  id        Int      @id @default(autoincrement())
+  teamId    Int
+  score     Int
+  timestamp DateTime @default(now())
+}

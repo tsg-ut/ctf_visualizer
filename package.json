@@ -1,0 +1,18 @@
+{
+  "name": "ctf-visualizer",
+  "private": true,
+  "scripts": {
+    "dev:server": "pnpm --filter @ctf-visualizer/server dev",
+    "dev:web": "pnpm --filter @ctf-visualizer/web dev",
+    "dev:live": "pnpm --filter @ctf-visualizer/live dev",
+    "dev": "pnpm run dev:server & pnpm run dev:web & pnpm run dev:live",
+    "start:live": "pnpm --filter @ctf-visualizer/live start",
+    "build": "pnpm -r build",
+    "db:generate": "pnpm --filter @ctf-visualizer/server db:generate",
+    "db:push": "pnpm --filter @ctf-visualizer/server db:push",
+    "db:reset": "pnpm --filter @ctf-visualizer/server db:reset"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
