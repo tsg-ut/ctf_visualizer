@@ -7,7 +7,6 @@ CTFのスコアや状況をリアルタイムに可視化するためのシス�
 pnpmを使用したモノレポ構成になっています。
 
 - **`apps/server`**: バックエンドサーバー (tRPC, Prisma, WebSocket)
-- **`apps/web`**: 一般ユーザー向けダッシュボード (Next.js)
 - **`apps/live`**: 配信・会場投影用ライブビュー (Next.js)
 - **`packages/shared`**: 各パッケージで共有される型定義とZodスキーマ
 
@@ -32,7 +31,6 @@ pnpm db:push
 
 - **全ての開発サーバーを起動**: `pnpm dev`
 - **サーバーのみ起動**: `pnpm dev:server`
-- **Web (3000番) のみ起動**: `pnpm dev:web`
 - **Live (3001番) のみ起動**: `pnpm dev:live`
 - **全てのパッケージをビルド**: `pnpm build`
 - **Liveビューを本番モードで起動**: `pnpm start:live`

@@ -3,7 +3,6 @@
   "private": true,
   "scripts": {
     "dev:server": "pnpm --filter @ctf-visualizer/server dev",
-    "dev:web": "pnpm --filter @ctf-visualizer/web dev",
     "dev:live": "pnpm --filter @ctf-visualizer/live dev",
     "dev": "pnpm run dev:server & pnpm run dev:web & pnpm run dev:live",
     "start:live": "pnpm --filter @ctf-visualizer/live start",
